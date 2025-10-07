@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+  </style>  
+<title>Earnify</title>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="image/logo-header.png" alt="logo" />
+    </div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#surveys">Surveys</a>
+      <a href="#wallet">Wallet</a>
+    </nav>
+    <a href="#" class="login-btn">Login</a>
+  </header>
+
+  <!-- HERO SECTION (BACKGROUND IMAGE) -->
+  <section class="hero">
+    <img src="image/text-header.png" alt="title" class="text-header" />
+  </section>
+
+<!-- SECTION: SURVEYS (BOX BLUR, TERPISAH) -->
+<section class="surveys-container main-container-blur">
+  <!-- SEARCH BAR UNGU -->
+  <div class="search-wrapper">
+    <input type="text" class="search-input" placeholder="Search survey…" />
+  </div>
+
+  <!-- SLIDER: 3 CARD TERLIHAT, 5 TOTAL -->
+  <div class="slider-area">
+    <button class="nav-btn left-btn" aria-label="Previous">
+      <!-- SVG panah kiri -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <div class="slider-viewport" id="survey-viewport">
+      <div class="slider-track" id="survey-track">
+        <!-- 1 -->
+        <article class="card">
+          <div class="card-media"><img src="image/phone.png" alt="Phone survey" /></div>
+          <h3>Phone Usage</h3>
+          <p>Track your daily screen habits.</p>
+          <button class="card-cta" aria-label="Open survey">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </article>
+        <!-- 2 -->
+        <article class="card">
+          <div class="card-media"><img src="image/snack.png" alt="Snack survey" /></div>
+          <h3>Snack Taste</h3>
+          <p>Vote your favorite flavors.</p>
+          <button class="card-cta" aria-label="Open survey">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </article>
+        <!-- 3 -->
+        <article class="card">
+          <div class="card-media"><img src="image/green.png" alt="Green survey" /></div>
+          <h3>Green Planet</h3>
+          <p>Support eco-friendly habits.</p>
+          <button class="card-cta" aria-label="Open survey">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </article>
+        <!-- 4 -->
+        <article class="card">
+          <div class="card-media"><img src="image/shoes.png" alt="Shoes survey" /></div>
+          <h3>Sport Shoes</h3>
+          <p>Choose your trusted brand.</p>
+          <button class="card-cta" aria-label="Open survey">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </article>
+        <!-- 5 -->
+        <article class="card">
+          <div class="card-media"><img src="image/pillow.png" alt="Pillow survey" /></div>
+          <h3>Sleep Comfort</h3>
+          <p>What's your ideal pillow?</p>
+          <button class="card-cta" aria-label="Open survey">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </article>
+      </div>
+    </div>
+
+    <button class="nav-btn right-btn" aria-label="Next">
+      <!-- SVG panah kanan -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</section>
+
+<!-- SECTION: WALLET (TERPISAH DI BAWAH) -->
+<section class="wallet-wrap" id="wallet">
+  <!-- Kotak ungu wallet -->
+  <div class="wallet-box">
+    <img src="image/wallet.png" class="wallet-icon" alt="Wallet" />
+    <div class="wallet-info">
+      <div class="wallet-label">Wallet Balance</div>
+      <div class="wallet-value">$100.00</div>
+    </div>
+  </div>
+
+  <!-- Aksi di samping kotak wallet -->
+  <div class="wallet-actions">
+    <div class="action">
+      <button class="circle-btn">
+        <img src="image/draw.png" alt="Withdraw" />
+      </button>
+      <span>Withdraw</span>
+    </div>
+    <div class="action">
+      <button class="circle-btn">
+        <img src="image/transfer.png" alt="Transfer Bank" />
+      </button>
+      <span>Transfer Bank</span>
+    </div>
+  </div>
+</section>
+
+<section class="latest-surveys" id="surveys">
+  <div class="latest-header">
+    <h2>Latest Surveys</h2>
+    <button class="view-more">View more</button>
+  </div>
+
+  <div class="latest-content">
+    <div class="main-card">
+      <img src="image/fitlife.png" alt="Main survey">
+      <div class="main-card-text">
+        <p class="survey-source">FitLife Wellness</p>
+        <h3>Daily Fitness & Wellbeing</h3>
+        <p class="survey-desc">
+          We want to understand how you maintain your fitness and wellness routine every day. 
+          Share your biggest motivation to stay healthy, as well as the challenges that make it harder to stay consistent.
+        </p>
+      </div>
+    </div>
+
+    <div class="side-cards">
+      <div class="side-card">
+        <img src="image/movie.png" alt="Movie Trends">
+        <div class="side-text">
+          <p class="survey-source">CineTrend Studio</p>
+          <h3>Movie Trends</h3>
+          <p>What's your favorite way to watch movies?</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <img src="image/vacation.png" alt="Vacation Plans">
+        <div class="side-text">
+          <p class="survey-source">TravelNest</p>
+          <h3>Vacation Plans</h3>
+          <p>Where would you love to travel next year?</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <img src="image/onlineshop.png" alt="Online Shopping">
+        <div class="side-text">
+          <p class="survey-source">GlobeMarket Insight</p>
+          <h3>Online Shopping</h3>
+          <p>Help us understand your e-commerce habits.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <img src="image/nail.jpeg" alt="Online Shopping">
+        <div class="side-text">
+          <p class="survey-source">NailbyNoa</p>
+          <h3>Nail Art Style</h3>
+          <p>Tell us your favorite nail art style!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="top-surveys">
+  <h2>TOP Surveys Of the Week</h2>
+
+  <div class="survey-card">
+    <img src="image/streetwear.png" alt="Streetwear">
+    <div class="survey-content">
+      <h3>#1 <span>Streetwear</span></h3>
+      <p>Share how you mix comfort and style in your daily outfits and wardrobe.</p>
+      <button>Click here</button>
+    </div>
+  </div>
+
+  <div class="survey-card">
+    <img src="image/duit.png" alt="Personal Finance">
+    <div class="survey-content">
+      <h3>#2 <span>Personal Finance</span></h3>
+      <p>How you usually manage your money and what tools help you stay on track?</p>
+      <button>Click here</button>
+    </div>
+  </div>
+
+  <div class="survey-card">
+    <img src="image/elearn.png" alt="Online Study">
+    <div class="survey-content">
+      <h3>#3 <span>Online Study</span></h3>
+      <p>Thoughts on digital learning platforms and how they've shaped your study routine.</p>
+      <button>Click here</button>
+    </div>
+  </div>
+</section>
+
+<div class="footer-icon">
+  <img src="image/footertext.png" alt="Dollar Icon">
+</div>
+
+<section class="footer-section">
+  <!-- background kamu -->
+  <img src="image/footer.png" alt="Footer Background" class="footer-bg">
+
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="image/logohitam.png" alt="Earnify Logo">
+    </div>
+
+    <p class="footer-tagline">
+      <span class="purple">Safe. Simple. Rewarding.</span><br>
+      That’s the <span class="purple">Earnify</span> promise.
+    </p>
+
+    <ul class="footer-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#surveys">Surveys</a></li>
+      <li><a href="#wallet">Wallet</a></li>
+      <li><a href="#">Privacy</a></li>
+    </ul>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
